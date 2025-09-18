@@ -2,22 +2,22 @@
   Ini adalah project test saya untuk masuk ke dalam sebuah instasi perusahaan
 ## 📂 Struktur Folder
 
-src
-│
-│
-├── components
-│ ├── CardList.jsx
-│ ├── Header.jsx
-│ ├── InputLabel.jsx
-│ └── MenuBar.jsx
-│
-├── layout
-│ └── LayoutApp.jsx
-│
-└── pages
-├── Index.jsx
-├── InputData.jsx
-└── InputValidasi.jsx
+src<br>
+│<br>
+│<br>
+├── components<br>
+│ ├── CardList.jsx<br>
+│ ├── Header.jsx<br>
+│ ├── InputLabel.jsx<br>
+│ └── MenuBar.jsx<br>
+│<br>
+├── layout<br>
+│ └── LayoutApp.jsx<br>
+│<br>
+└── pages<br>
+├── Index.jsx<br>
+├── InputData.jsx<br>
+└── InputValidasi.jsx<br>
 
 ## 📌 Penjelasan Strukturdipakai pada aplikasi.
 
